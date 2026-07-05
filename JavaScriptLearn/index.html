@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+</head>
+<body>
+    <h1  id="title">Hello we are learning, JS</h1>
+
+    <ul id="list" >
+        <li class="language">Python</li>
+        <li class="language">JavaScript</li>
+        <li class="language">Java</li>
+        <li class="language">C++</li>
+         <li class="language">Go</li>
+    </ul>
+
+
+
+
+<script src="intro.js"></script>
+   <script>
+    console.log("Hello world");
+
+    console.log(document.getElementById("title"));
+    let title = document.getElementById("title");
+    console.log(title.textContent);
+
+    title.style.color = "red";
+
+    title.textContent = "This is the updated content";
+
+    const languages = document.getElementsByClassName("language");
+    console.log(languages);
+
+    console.log(languages[0].textContent);
+
+   </script>
+   
+</body>
+</html>

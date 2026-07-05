@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navigation Bar</title>
+
+    <!-- cdn link for remix icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        box-sizing: border-box;
+
+        padding: 0;
+        margin: 0;
+      }
+
+      .logo a {
+        display: inline-block;
+        height: 40px;
+        width: 40px;
+      }
+
+      nav a img {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        object-fit: cover; /* cover, contain, fill, scale-down */
+      }
+
+      nav div {
+        display: flex;
+        align-items: center;
+        padding: 20px;
+        letter-spacing: 2px;
+        gap: 5px;
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        background-color: #f5ebeb;
+        box-shadow: inset 0 -1px 0 #e0c8c8;
+      }
+
+      nav .nav-links {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+      }
+
+      .nav-links li a,
+      .nav-icons li a {
+        text-decoration: none;
+        color: black;
+        font-size: 18px;
+      }
+
+      .nav-icons {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+      }
+
+      #order-now a {
+        background-color: #f94a4a;
+        padding: 10px 15px;
+        border-radius: 10px;
+        color: white;
+        font-weight: 500;
+      }
+
+      #order-now a:hover {
+        background-color: #f94a4a;
+        padding: 10px 15px;
+        border-radius: 10px;
+        color: white;
+        font-weight: 500;
+      }
+
+      #order-now a span {
+        display: inline-block;
+        margin-right: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav>
+      <div class="logo">
+        <a href="">
+          <img
+            src="https://www.shutterstock.com/shutterstock/photos/2278726727/display_1500/stock-vector-minimalistic-circular-logo-sample-vector-2278726727.jpg"
+            alt=""
+          />
+        </a>
+        <h3>Home</h3>
+      </div>
+      <ul class="nav-links">
+        <li><a href="">About</a></li>
+        <li><a href="">Menu</a></li>
+        <li><a href="">chefs</a></li>
+        <li><a href="">Reservation</a></li>
+        <li><a href="">Reviews</a></li>
+        <li><a href="">Contact</a></li>
+      </ul>
+
+      <ul class="nav-icons">
+        <li>
+          <a href=""><i class="ri-search-line"></i></a>
+        </li>
+        <li id="order-now">
+          <a href=""
+            ><span><i class="ri-shopping-bag-line"></i></span>Order Now</a
+          >
+        </li>
+      </ul>
+    </nav>
+  </body>
+</html>

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Card</title>
+
+    <!-- cdn link for remix-icon -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #f0f0f0;
+      }
+      .card {
+        width: 300px;
+        height: 400px;
+        background-color: #f5ebeb;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        /* card animation  */
+        transition: transform 0.3s ease;
+        padding: 15px 0px;
+      }
+
+      .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+      }
+
+      #img-box {
+        width: 100px;
+        height: 100px;
+        margin: 20px auto;
+        border-radius: 50%;
+      }
+      #img-box img {
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .profile-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .profile-info h3 {
+        color: #333;
+        line-height: 0;
+        padding: 0;
+        margin-bottom: 10px;
+      }
+      .profile-info h5 {
+        color: #777;
+        line-height: 0;
+        padding: 0;
+      }
+
+      #horizontal-line {
+        width: 80%;
+        height: 1px;
+        background-color: #ccc;
+        margin-top: 20px;
+      }
+
+      .profile-container p {
+        padding: 10px 20px;
+        text-align: center;
+        color: #555;
+      }
+
+      .profile-container button {
+        padding: 10px 40px;
+        background-color: #e63737;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        width: 80%;
+      }
+
+      .profile-container ul {
+        display: flex;
+        list-style: none;
+        gap: 10px;
+        margin-top: 20px;
+        justify-content: center;
+      }
+
+      .profile-container ul li a {
+        text-decoration: none;
+        color: #555;
+        transition: color 0.3s ease;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="profile-container">
+        <div id="img-box">
+          <img
+            src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cHJvZmlsZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=500&q=60"
+            alt="Profile Picture"
+          />
+        </div>
+        <div class="profile-info">
+          <h3>Ram Udgar Yadav</h3>
+          <h5>IoT Coordinator & Lecturer</h5>
+        </div>
+        <div id="horizontal-line"></div>
+        <p>Here is some additional information about the person.</p>
+        <button>Send Email</button>
+
+        <ul>
+          <li>
+            <a href=""><i class="ri-facebook-box-fill"></i></a>
+          </li>
+          <li>
+            <a href=""><i class="ri-linkedin-box-fill"></i></a>
+          </li>
+          <li>
+            <a href=""><i class="ri-twitter-fill"></i></a>
+          </li>
+          <li>
+            <a href=""><i class="ri-github-fill"></i></a>
+          </li>
+          <li>
+            <a href=""><i class="ri-instagram-fill"></i></a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </body>
+</html>
