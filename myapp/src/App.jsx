@@ -5,8 +5,9 @@ import AboutusPage from "./Pages/AboutusPage";
 import SignupPage from "./Pages/SignupPage";
 import LoginPage from "./Pages/LoginPage";
 import ContactPage from "./Pages/ContactPage";
-import FooterComponent from "./Components/FooterComponent";
 import CourseCard from "./Pages/CoursePage";
+import ProgramPage from "./Pages/ProgramPage";
+import Footer from "./Components/FooterComponent";
 // import Counter from "./Counter";
 // import Welcome from "./welcome";
 function App() {
@@ -31,9 +32,10 @@ function App() {
           <Route path='/login' element={<LoginPage/>} />
           <Route path='/contact' element={<ContactPage/>} />
           <Route path='/courses' element={<CourseCard/>} />
+          <Route path='/programs' element={<ProgramPage/>} />
 
         </Routes>
-        <FooterComponent />
+        <Footer/>
       </Router>
     </>
   );
