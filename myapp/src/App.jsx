@@ -8,6 +8,7 @@ import ContactPage from "./Pages/ContactPage";
 import CourseCard from "./Pages/CoursePage";
 import ProgramPage from "./Pages/ProgramPage";
 import Footer from "./Components/FooterComponent";
+import WeatherAPI from "./Pages/WeatherAPI";
 // import Counter from "./Counter";
 // import Welcome from "./welcome";
 function App() {
@@ -33,6 +34,7 @@ function App() {
           <Route path='/contact' element={<ContactPage/>} />
           <Route path='/courses' element={<CourseCard/>} />
           <Route path='/programs' element={<ProgramPage/>} />
+          <Route path='/weather' element={<WeatherAPI/>} />
 
         </Routes>
         <Footer/>
