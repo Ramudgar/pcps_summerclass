@@ -46,6 +46,12 @@ const Navbar = () => {
             >
               Signup
             </Link>
+            <Link
+              to="/weather"
+              className="text-gray-600 hover:text-black transition"
+            >
+              Weather
+            </Link>
           </div>
 
           {/* Mobile Menu Button */}

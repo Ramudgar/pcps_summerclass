@@ -7,6 +7,7 @@ import ServicesPage from "./Pages/ServicesPage";
 import LoginPage from "./Pages/LoginPage";
 import SignupPage from "./Pages/SignupPage";
 import Footer from "./Components/FooterComponent";
+import WeatherAPI from "./Pages/WeatherAPI";
 
 // import Greeting from './Greeting.jsx'
 function App() {
@@ -21,6 +22,7 @@ function App() {
           <Route path="/services"  element={<ServicesPage />} />
           <Route path="/login"  element={<LoginPage />} />
           <Route path="/signup"  element={<SignupPage />} />
+          <Route path="/weather"  element={<WeatherAPI />} />
 
           </Routes>
           <Footer />
